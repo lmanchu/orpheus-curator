@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Logs
+logs/
+*.log
+
+# Chrome user data (login sessions — NEVER commit)
+chrome-user-data*/
+hermes/Cookies*
+hermes/Default/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Posted history (personal)
+posted-*.json
+replied-*.json
+daily-*.json
+follower-tracking.json
+dynamic-config.json
+learned-bots.json
+anime-cache.json
+pending-articles.json
+reddit-daily-stats.json
+
+# Reports / debug
+reports/
+grok-reports/
+backups/
+debug-*.png
+debug-*.html
+twitter-*.png
+linkedin-*.png
+error-screenshot-*.png
+current-tweet.txt
+
+# macOS
+.DS_Store
+
+# LaunchAgent plists
+*.plist
