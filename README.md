@@ -80,7 +80,7 @@ This repo handles the **scrape + draft** half. The **queue + approval** half is 
 |---|---|
 | **Multi-bot gateway** | [OpenClaw](https://github.com/openclaw) — runs your Telegram/Discord/LINE bots, hosts the mini app behind a Cloudflare tunnel |
 | **Personal EA** | [Hermes Agent](https://github.com/NousResearch/hermes-agent) — SQLite session memory + SOUL.md persona, can host the mini app server |
-| **X/Twitter evidence** | [TweetClaw](https://github.com/Xquik-dev/tweetclaw) - optional OpenClaw plugin for collecting public X/Twitter search, reply, and follower context before drafting |
+| **X/Twitter evidence** | [TweetClaw](https://github.com/Xquik-dev/tweetclaw) — optional OpenClaw plugin for collecting public X/Twitter search, reply, and follower context before drafting |
 | **Queue API** | A small Node module exposing `enqueueOrpheusPost / enqueueOrpheusReply` that writes to your DB + Discord + Telegram. Reference contract below. |
 
 You can swap any of these. The contract this repo expects is a Node module exporting:
@@ -106,7 +106,7 @@ Suggested workflow:
 
 1. Ask OpenClaw to search recent public X/Twitter posts, replies, or follower context with TweetClaw.
 2. Save only reviewed URLs, author handles, timestamps, and short summaries into a local sidecar such as `hot.md`.
-3. Run `node content-generator.js` or the scheduled curator.
+3. Run `node twitter-curator.js` or the scheduled curator.
 4. Approve or reject the resulting draft through the Discord or Telegram queue before clicking the X intent URL.
 
 Guardrails:
